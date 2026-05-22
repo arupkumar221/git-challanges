@@ -1,0 +1,200 @@
+give some notes about git and github use cases in devopsGit and GitHub Notes for DevOps
+What is Git?
+
+Git is a distributed version control system used to track changes in source code, infrastructure files, scripts, and configuration files.
+
+Main Features
+Version tracking
+Collaboration between developers
+Branching and merging
+Rollback to previous versions
+Distributed working system
+What is GitHub?
+
+GitHub is a cloud-based platform that hosts Git repositories and provides collaboration features.
+
+GitHub Features
+Remote repository hosting
+Pull Requests (PR)
+Code review
+Actions (CI/CD)
+Issue tracking
+Team collaboration
+Security scanning
+Git Architecture
+5
+Three Main Areas in Git
+Working Directory
+Where files are created/modified
+Staging Area
+Temporary area before commit
+Local Repository
+Stores committed versions
+Remote Repository
+Repository hosted on GitHub
+Basic Git Commands
+Command	Purpose
+git init	Initialize repository
+git clone <url>	Copy repository
+git status	Check status
+git add .	Add files to staging
+git commit -m "msg"	Save changes
+git push	Upload code
+git pull	Download latest changes
+git branch	Show branches
+git checkout	Switch branch
+git merge	Merge branches
+git log	View commit history
+Git Workflow in DevOps
+6
+Step-by-Step Flow
+1. Developer writes code
+
+Code is written in local machine.
+
+2. Git tracks changes
+git add .
+git commit -m "Added login feature"
+3. Push to GitHub
+git push origin main
+4. CI/CD Pipeline Trigger
+
+Tools like:
+
+Jenkins
+GitHub Actions
+GitLab
+:
+automatically:
+
+Build application
+Run tests
+Deploy to server/cloud
+Use Cases of Git and GitHub in DevOps
+1. Source Code Management (SCM)
+
+Store and manage application code.
+
+Example
+
+Multiple developers working on same project.
+
+2. CI/CD Integration
+
+GitHub triggers automated deployment pipelines.
+
+Example
+Developer → GitHub → Jenkins → Docker → Kubernetes → Production
+3. Infrastructure as Code (IaC)
+
+Store infrastructure files.
+
+Tools
+Terraform
+Ansible
+Kubernetes YAML files
+4. Version Control
+
+Track who changed what and when.
+
+Example
+
+If deployment fails:
+
+git revert <commit-id>
+
+Rollback to stable version.
+
+5. Team Collaboration
+
+Developers work together using:
+
+Branches
+Pull Requests
+Code reviews
+6. Backup and Recovery
+
+GitHub acts as cloud backup.
+
+Even if local system crashes, code is safe.
+
+7. Automation
+
+GitHub webhooks trigger:
+
+Testing
+Security scan
+Docker build
+Deployment
+Branching Strategy
+6
+Common Branches
+Branch	Purpose
+main/master	Production code
+develop	Development code
+feature	New feature work
+release	Release preparation
+hotfix	Emergency fixes
+Real-Time DevOps Scenario
+Scenario: E-Commerce Application Deployment
+Process
+Developer writes code
+Pushes code to GitHub
+Jenkins detects changes
+Build Docker image
+Push image to Docker Hub
+Kubernetes deploys application
+Monitoring tools check health
+Tools Used
+Git
+GitHub
+Jenkins
+Docker
+Kubernetes
+Advantages of Git in DevOps
+Advantage	Benefit
+Fast	Quick operations
+Distributed	Work offline
+Secure	SHA hashing
+Easy rollback	Restore old versions
+Collaboration	Multiple developers
+Automation support	CI/CD integration
+Important Interview Questions
+Basic Questions
+What is Git?
+Difference between Git and GitHub?
+What is branching?
+What is merge conflict?
+Difference between git pull and git fetch?
+Scenario-Based Questions
+Q1:
+
+Developer accidentally deleted production code. How to recover?
+
+Answer:
+
+Use:
+
+git log
+git revert <commit-id>
+Q2:
+
+Two developers modified same file. What happens?
+
+Answer:
+
+Git creates a merge conflict.
+
+Developer manually resolves conflict.
+
+Q3:
+
+How Git helps in CI/CD?
+
+Answer:
+
+GitHub webhook triggers automation pipeline whenever code is pushed.
+
+Common Git Commands Used Daily
+git status
+git add .
